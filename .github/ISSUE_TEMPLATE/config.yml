@@ -1,0 +1,6 @@
+# @author Moyling @ Sedona Projects
+blank_issues_enabled: true
+contact_links:
+  - name: SedonaProject repository docs
+    url: https://github.com/
+    about: Check the repository README and docs before opening an issue.

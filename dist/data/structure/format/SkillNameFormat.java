@@ -1,3 +1,6 @@
+/**
+ * @author Moyling @ Sedona Projects
+ */
 /*
  * This file is part of the L2ClientDat project.
  * 
@@ -23,9 +26,9 @@ import java.util.Map;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
-import com.majestic.actions.ActionTask;
-import com.majestic.listeners.FormatListener;
-import com.majestic.util.Util;
+import org.sedona.actions.ActionTask;
+import org.sedona.listeners.FormatListener;
+import org.sedona.util.Util;
 
 public class SkillNameFormat implements FormatListener
 {

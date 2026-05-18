@@ -1,3 +1,4 @@
+<!-- @author Moyling @ Sedona Projects -->
 <component name="ArtifactManager">
   <artifact type="jar" name="L2ClientDat:jar">
     <output-path>$PROJECT_DIR$/dist/libs</output-path>

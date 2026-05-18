@@ -1,0 +1,47 @@
+# @author Moyling @ Sedona Projects
+name: SedonaProject Build
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  build:
+    name: Compile and package
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "23"
+
+      - name: Compile sources
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force -Path build/classes | Out-Null
+          Get-ChildItem java -Recurse -Filter *.java | ForEach-Object FullName | Set-Content build/sources.txt
+          javac -encoding UTF-8 -d build/classes '@build/sources.txt'
+
+      - name: Package runnable jar
+        shell: pwsh
+        run: |
+          jar cfm dist/libs/L2ClientDat.jar java/META-INF/MANIFEST.MF -C build/classes .
+
+      - name: Upload application artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: SedonaProject-L2ClientDat
+          path: |
+            dist/**
+            README.md
+            CHANGELOG.md

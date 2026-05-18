@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- @author Moyling @ Sedona Projects -->
 <list name="CT0 Interlude">
 	<link pattern="ActionName-[\w]+\.dat" file="actionname" version="ScionsOfDestiny" />
 	<link pattern="armorgrp.dat" file="armorgrp" version="ScionsOfDestiny" />

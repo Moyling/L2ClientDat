@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- @author Moyling @ Sedona Projects -->
 <list name="Salvation - Classic Antharas">
 	<link pattern="24hzSchema.dat" file="24hzschema" version="Awakening" />
 	<link pattern="Ability.dat" file="ability" version="Valiance" />

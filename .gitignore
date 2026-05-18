@@ -1,2 +1,28 @@
-out
-dist/log
+# @author Moyling @ Sedona Projects
+
+# Build output
+build/
+out/
+target/
+*.class
+
+# Runtime logs
+dist/log/
+/log/
+*.log
+
+# Local runtime state
+*.tmp
+*.bak
+*.swp
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IntelliJ local state
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/usage.statistics.xml
+.idea/shelf/
