@@ -38,7 +38,7 @@ jobs:
           jar cfm dist/libs/L2ClientDat.jar java/META-INF/MANIFEST.MF -C build/classes .
 
       - name: Upload application artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: SedonaProject-L2ClientDat
           path: |
